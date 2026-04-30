@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Dip Pal Portfolio</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="stylesheet" href="adminpanel.css">
+</head>
+
+<body>
+    <span class="ambient a" aria-hidden="true"></span>
+    <span class="ambient b" aria-hidden="true"></span>
+
+    <main class="layout">
+        <header class="top">
+            <div>
+                <span class="chip">Portfolio Admin Suite</span>
+                <h1>Advanced Dashboard</h1>
+                <p>Edit content, upload CV, and manage skills and education with live-ready settings.</p>
+            </div>
+            <div class="actions">
+                <button type="button" class="btn btn-soft theme-btn" id="theme-toggle" aria-label="Use light mode">
+                    <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+                    <span class="theme-icon theme-icon-moon" aria-hidden="true">☾</span>
+                </button>
+                <a href="index.html" class="btn btn-soft">Open Portfolio</a>
+                <button type="button" class="btn btn-soft" id="admin-logout">Logout</button>
+            </div>
+        </header>
+
+        <form id="admin-dashboard-form" class="grid" novalidate>
+            <section class="card">
+                <h2>Profile And Contact</h2>
+                <div class="fields">
+                    <div class="field">
+                        <label for="hero-subtitle">Hero Subtitle</label>
+                        <input id="hero-subtitle" type="text" maxlength="120">
+                    </div>
+                    <div class="field">
+                        <label for="email">Gmail</label>
+                        <input id="email" type="email" maxlength="120">
+                    </div>
+                    <div class="field">
+                        <label for="phone">Phone</label>
+                        <input id="phone" type="text" maxlength="30">
+                    </div>
+                    <div class="field">
+                        <label for="cv-download-name">CV Download File Name</label>
+                        <input id="cv-download-name" type="text" maxlength="100">
+                    </div>
+                    <div class="field-wide">
+                        <label for="cv-href">CV URL (local file or URL)</label>
+                        <input id="cv-href" type="text" maxlength="250">
+                    </div>
+                    <div class="field-wide">
+                        <label for="cv-upload">Upload CV PDF From System</label>
+                        <input id="cv-upload" type="file" accept="application/pdf,.pdf">
+                        <div class="footer-actions">
+                            <button type="button" class="btn btn-soft" id="clear-cv-upload">Remove Uploaded CV</button>
+                            <p class="mini" id="cv-upload-status">No uploaded CV selected.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Hero Section</h2>
+                <div class="fields">
+                    <div class="field">
+                        <label for="hero-first-name">First Name</label>
+                        <input id="hero-first-name" type="text" maxlength="50" placeholder="e.g., Dip">
+                    </div>
+                    <div class="field">
+                        <label for="hero-last-name">Last Name</label>
+                        <input id="hero-last-name" type="text" maxlength="50" placeholder="e.g., Pal">
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>About Section</h2>
+                <div class="fields">
+                    <div class="field-wide">
+                        <label for="about-line-1">About Line 1</label>
+                        <textarea id="about-line-1"></textarea>
+                    </div>
+                    <div class="field-wide">
+                        <label for="about-line-2">About Line 2</label>
+                        <textarea id="about-line-2"></textarea>
+                    </div>
+                    <div class="field">
+                        <label for="birthday">Birthday (DD/MM/YYYY)</label>
+                        <input id="birthday" type="text" maxlength="10" placeholder="14/02/2006">
+                    </div>
+                    <div class="field">
+                        <label for="location">Location</label>
+                        <input id="location" type="text" maxlength="100" placeholder="City, State">
+                    </div>
+                    <div class="field">
+                        <label for="postal-code">Postal Code / PIN</label>
+                        <input id="postal-code" type="text" maxlength="20" placeholder="712512">
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <h2>Social Media Links</h2>
+                <div class="fields">
+                    <div class="field-wide">
+                        <label for="social-facebook">Facebook URL</label>
+                        <input id="social-facebook" type="url" maxlength="250" placeholder="https://www.facebook.com/...">
+                    </div>
+                    <div class="field-wide">
+                        <label for="social-instagram">Instagram URL</label>
+                        <input id="social-instagram" type="url" maxlength="250" placeholder="https://www.instagram.com/...">
+                    </div>
+                    <div class="field-wide">
+                        <label for="social-github">GitHub URL</label>
+                        <input id="social-github" type="url" maxlength="250" placeholder="https://github.com/...">
+                    </div>
+                    <div class="field-wide">
+                        <label for="social-linkedin">LinkedIn URL</label>
+                        <input id="social-linkedin" type="url" maxlength="250" placeholder="https://www.linkedin.com/...">
+                    </div>
+                </div>
+            </section>
+
+            <section class="card">
+                <div class="section-head">
+                    <h2>Education</h2>
+                    <button type="button" class="btn btn-soft" id="add-education">+ Add Education</button>
+                </div>
+                <div class="education-wrap" id="education-wrap"></div>
+            </section>
+
+            <section class="card">
+                <div class="section-head">
+                    <h2>Skills</h2>
+                    <button type="button" class="btn btn-soft" id="add-skill">+ Add Skill</button>
+                </div>
+                <p class="mini">Edit skill names and percentage levels.</p>
+                <div class="skills-wrap" id="skills-wrap"></div>
+            </section>
+
+            <section class="card">
+                <div class="footer-actions">
+                    <button type="submit" class="btn btn-primary">Save Changes</button>
+                    <button type="button" class="btn btn-soft" id="reset-defaults">Reset Defaults</button>
+                    <p id="save-status" class="status" aria-live="polite"></p>
+                </div>
+            </section>
+        </form>
+    </main>
+
+    <div class="loader-overlay" id="loader" aria-live="polite">
+        <div class="loader-card">
+            <div class="spinner" aria-hidden="true"></div>
+            <p class="loader-text" id="loader-text">Loading admin dashboard...</p>
+        </div>
+    </div>
+
+    <script src="adminpanel.js"></script>
+</body>
+
+</html>
+

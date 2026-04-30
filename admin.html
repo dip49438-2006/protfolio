@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Dip Pal Portfolio</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+    <span class="bg-shape one" aria-hidden="true"></span>
+    <span class="bg-shape two" aria-hidden="true"></span>
+
+    <main class="auth-wrap" aria-labelledby="admin-title">
+        <div class="auth-top">
+            <p class="brand">Portfolio Security</p>
+            <button type="button" id="theme-toggle" class="theme-btn" aria-label="Use light mode">
+                <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+                <span class="theme-icon theme-icon-moon" aria-hidden="true">☾</span>
+            </button>
+        </div>
+
+        <section class="auth-card">
+            <span class="auth-badge">Admin Access</span>
+            <h1 id="admin-title">Control Panel Login</h1>
+            <p class="subtitle">Use your admin credentials to manage portfolio content, skills, education, and downloadable CV from one dashboard.</p>
+
+            <form class="form" id="admin-login-form" novalidate>
+                <div>
+                    <label for="admin-username">Username</label>
+                    <input id="admin-username" name="username" type="text" autocomplete="username" required>
+                </div>
+                <div>
+                    <label for="admin-password">Password</label>
+                    <input id="admin-password" name="password" type="password" autocomplete="current-password" required>
+                </div>
+                <div class="actions">
+                    <button type="submit" class="btn">Login</button>
+                    <a class="link-btn" href="index.html">Back To Portfolio</a>
+                </div>
+                <p class="status" id="login-status" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <div class="loader-overlay" id="loader" aria-live="polite">
+        <div class="loader-card">
+            <div class="spinner" aria-hidden="true"></div>
+            <p class="loader-text" id="loader-text">Loading secure admin interface...</p>
+        </div>
+    </div>
+
+    <script src="admis.js"></script>
+</body>
+
+</html>
+

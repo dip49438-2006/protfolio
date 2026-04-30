@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dip Pal | Professional Full Stack Developer</title>
+    <meta name="description" content="Dip Pal is a Full Stack and MERN developer portfolio featuring live GitHub presence, project filtering, contact validation, and polished interactive UI.">
+    <meta name="keywords" content="Dip Pal, Full Stack Developer, MERN Developer, Portfolio, React, Node.js, MongoDB, JavaScript, Web Developer">
+    <meta name="author" content="Dip Pal">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="index.html">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Dip Pal | Professional Full Stack Developer">
+    <meta property="og:description" content="A polished developer portfolio with live GitHub presence, interactive projects, and a production-ready contact flow.">
+    <meta property="og:url" content="index.html">
+    <meta property="og:image" content="assets/og-preview.svg">
+    <meta property="og:image:alt" content="Dip Pal portfolio preview">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Dip Pal | Professional Full Stack Developer">
+    <meta name="twitter:description" content="Full stack developer portfolio with live GitHub presence, advanced UI, and deployment-ready contact flow.">
+    <meta name="twitter:image" content="assets/og-preview.svg">
+    <link rel="manifest" href="manifest.webmanifest">
+    <meta name="theme-color" content="#0a0a0a">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Dip Pal",
+            "jobTitle": "Full Stack Developer",
+            "url": "index.html",
+            "image": "assets/og-preview.svg",
+            "sameAs": [
+                "https://github.com/dip49438-2006",
+                "https://www.linkedin.com/in/dip-pal-394704288",
+                "https://www.instagram.com/dippal7639?igsh=MXgyYTF4cHZvancyOA==",
+                "https://www.facebook.com/share/18WxpdoXS3/"
+            ],
+            "alumniOf": {
+                "@type": "CollegeOrUniversity",
+                "name": "Supreme Institute of Management and Technology"
+            },
+            "knowsAbout": ["HTML", "CSS", "JavaScript", "React", "Node.js", "Express", "MongoDB", "MySQL", "Python", "Java"]
+        }
+    </script>
+</head>
+
+<body>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <div class="nav-logo">Dip Pal</div>
+                <div class="nav-actions">
+                    <button id="theme-toggle" class="theme-btn" title="Toggle Theme">
+                        <i class="fas fa-moon" aria-hidden="true"></i>
+                        <i class="fas fa-sun" aria-hidden="true"></i>
+                    </button>
+                    <a href="./assets/DIP%20PAL_CV.pdf" class="nav-cv-btn" download="DIP PAL_CV.pdf" id="nav-cv-link">
+                        <i class="fas fa-download"></i>
+                        <span>Download CV</span>
+                    </a>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
+                <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <canvas id="hero-particles" class="hero-canvas"></canvas>
+        <div class="hero-content">
+            <h1 class="hero-title">Hi, I'm <span class="type-effect" id="type-effect"></span></h1>
+            <p class="hero-subtitle" id="hero-subtitle">Full Stack & MERN Developer | BCA Student | Passionate Coder</p>
+            <div class="hero-badges">
+                <span class="hero-badge hero-badge-availability"><i class="fas fa-circle"></i> Open to Work</span>
+                <span class="hero-badge"><i class="far fa-clock"></i> Local Time: <span id="local-time">--:--</span></span>
+            </div>
+            <a href="#projects" class="cta-btn">View My Work</a>
+        </div>
+        <div class="hero-image">
+            <img src="assets/dip2.jpg" alt="Dip Pal" class="hero-photo" loading="eager" decoding="async">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p id="about-line-1">Hi, I'm <strong>Dip Pal</strong>, a passionate Full Stack Developer from Kalna, West Bengal.
+                    Currently pursuing BCA at Supreme Institute of Management and Technology.</p>
+                <p id="about-line-2">I specialize in building responsive, user-friendly websites and applications using modern
+                    technologies. Love turning complex problems into elegant solutions!</p>
+                <div class="about-info">
+                    <p><i class="fas fa-calendar-alt"></i> 14/02/2006</p>
+                    <p><i class="fas fa-envelope"></i> <span id="about-email-text">dip49438@gmail.com</span></p>
+                    <p><i class="fas fa-phone"></i> <span id="about-phone-text">+91 9339355429</span></p>
+                    <p><i class="fas fa-map-marker-alt"></i> PIN: 712512</p>
+                </div>
+                <div class="about-highlights" aria-label="Developer highlights">
+                    <article class="about-highlight-card">
+                        <i class="fas fa-laptop-code" aria-hidden="true"></i>
+                        <h3>Modern Web Stack</h3>
+                        <p>Builds fast interfaces with clean code and responsive layouts.</p>
+                    </article>
+                    <article class="about-highlight-card">
+                        <i class="fas fa-layer-group" aria-hidden="true"></i>
+                        <h3>Full Stack Projects</h3>
+                        <p>Handles frontend, backend, API integration, and deployment flow.</p>
+                    </article>
+                    <article class="about-highlight-card">
+                        <i class="fas fa-rocket" aria-hidden="true"></i>
+                        <h3>Growth Mindset</h3>
+                        <p>Always learning, improving performance, and delivering better UX.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <h2 class="section-title">Education</h2>
+        <div class="education-grid" id="education-grid">
+            <article class="education-card">
+                <div class="edu-icon"><i class="fas fa-school"></i></div>
+                <h3 id="edu-title-1">Secondary</h3>
+                <p class="edu-meta" id="edu-meta-1">2021 - Kalna Ambika Mahismardini High School</p>
+                <p id="edu-desc-1">Completed secondary education in 2021 from Kalna Ambika Mahismardini High School.</p>
+            </article>
+            <article class="education-card">
+                <div class="edu-icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3 id="edu-title-2">Higher Secondary</h3>
+                <p class="edu-meta" id="edu-meta-2">2023 - Kalna Maharaja's High School</p>
+                <p id="edu-desc-2">Completed higher secondary in 2023 from Kalna Maharaja's High School.</p>
+            </article>
+            <article class="education-card">
+                <div class="edu-icon"><i class="fas fa-laptop-code"></i></div>
+                <h3 id="edu-title-3">BCA (Present)</h3>
+                <p class="edu-meta" id="edu-meta-3">2023 - Present | Supreme Institute Management And Technology</p>
+                <p id="edu-desc-3">Currently pursuing BCA (Bachelor of Computer Applications) since 2023.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="skills-grid" id="skills-grid">
+            <div class="skill-item frontend" data-skill-slot="1"><i class="fab fa-html5"></i><span class="skill-name">HTML/CSS/JS</span>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="95"></div>
+                </div>
+            </div>
+            <div class="skill-item frontend" data-skill-slot="2"><i class="fab fa-react"></i><span class="skill-name">React</span>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="85"></div>
+                </div>
+            </div>
+            <div class="skill-item backend" data-skill-slot="3"><i class="fab fa-node-js"></i><span class="skill-name">Node/Express</span>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="80"></div>
+                </div>
+            </div>
+            <div class="skill-item backend" data-skill-slot="4"><i class="fas fa-database"></i><span class="skill-name">MongoDB</span>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="78"></div>
+                </div>
+            </div>
+            <div class="skill-item" data-skill-slot="5"><i class="fas fa-code"></i><span class="skill-name">C</span>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="75"></div>
+                </div>
+            </div>
+            <div class="skill-item" data-skill-slot="6"><i class="fas fa-server"></i><span class="skill-name">MySQL</span>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="82"></div>
+                </div>
+            </div>
+            <div class="skill-item" data-skill-slot="7"><i class="fab fa-python"></i><span class="skill-name">Python</span>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="90"></div>
+                </div>
+            </div>
+            <div class="skill-item" data-skill-slot="8"><i class="fab fa-java"></i><span class="skill-name">Java</span>
+                <div class="skill-bar">
+                    <div class="skill-progress" data-width="70"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live Presence Section -->
+    <section id="presence" class="presence">
+        <h2 class="section-title">Live Presence</h2>
+        <p class="section-intro">This section pulls public GitHub data to keep the portfolio current and proof-driven.</p>
+        <div class="presence-layout">
+            <div class="presence-summary">
+                <div class="presence-status" id="presence-status">
+                    <span class="presence-dot"></span>
+                    <span>Loading live developer profile...</span>
+                </div>
+                <div class="presence-stats" id="presence-stats">
+                    <div class="presence-stat">
+                        <span class="presence-number" id="github-repos-count">--</span>
+                        <span class="presence-label">Public Repos</span>
+                    </div>
+                    <div class="presence-stat">
+                        <span class="presence-number" id="github-followers">--</span>
+                        <span class="presence-label">Followers</span>
+                    </div>
+                    <div class="presence-stat">
+                        <span class="presence-number" id="github-stars">--</span>
+                        <span class="presence-label">Stars</span>
+                    </div>
+                </div>
+                <div class="presence-actions">
+                    <a href="https://github.com/dip49438-2006" target="_blank" rel="noopener noreferrer" class="cta-btn presence-btn">View GitHub Profile</a>
+                    <button type="button" class="ghost-btn" id="refresh-presence-btn"><i class="fas fa-rotate"></i> Refresh Live Data</button>
+                </div>
+            </div>
+            <div class="live-projects-panel">
+                <div class="live-projects-header">
+                    <h3>Latest Public Projects</h3>
+                    <span id="live-projects-updated">Updating...</span>
+                </div>
+                <div class="live-projects-grid" id="live-projects-grid">
+                    <div class="live-project-skeleton">Fetching live repositories from GitHub...</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <h2 class="section-title">GitHub Projects</h2>
+        <p class="section-intro">This section is synced from my GitHub account, so any new repository I publish will appear here automatically.</p>
+        <div class="projects-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web</button>
+            <button class="filter-btn" data-filter="mern">MERN</button>
+            <button class="filter-btn" data-filter="other">Other</button>
+            <button class="filter-btn" data-filter="favorites">Favorites</button>
+        </div>
+        <div class="projects-controls">
+            <label class="sr-only" for="project-search">Search projects</label>
+            <input type="search" id="project-search" class="project-search" placeholder="Search by title, tag, or description">
+            <label class="sr-only" for="project-sort">Sort projects</label>
+            <select id="project-sort" class="project-sort" aria-label="Sort projects">
+                <option value="default">Sort: Featured</option>
+                <option value="az">Sort: A to Z</option>
+                <option value="za">Sort: Z to A</option>
+            </select>
+        </div>
+        <p class="projects-meta" id="projects-meta" aria-live="polite">Showing all projects</p>
+        <div class="projects-grid" id="projects-grid">
+            <!-- Projects populated by JS -->
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close">&times;</span>
+        <div class="lightbox-content">
+            <div class="lightbox-desc">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-text"></p>
+                <a id="lightbox-link" href="#" target="_blank">Live Demo</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-layout">
+            <div class="contact-info-panel">
+                <h3>Let's connect</h3>
+                <p>Reach out through social media or send me a direct message anytime.</p>
+                <div class="contact-links">
+                    <a href="https://www.facebook.com/share/18WxpdoXS3/" target="_blank" rel="noopener noreferrer"
+                        aria-label="Facebook" class="contact-social facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/dippal7639?igsh=MXgyYTF4cHZvancyOA==" target="_blank"
+                        rel="noopener noreferrer" aria-label="Instagram" class="contact-social instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://github.com/dip49438-2006" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub" class="contact-social github"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/dip-pal-394704288" target="_blank" rel="noopener noreferrer"
+                        aria-label="LinkedIn" class="contact-social linkedin"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+                <div class="contact-details">
+                    <a href="tel:+919339355429" class="contact-detail" id="contact-phone-link">
+                        <i class="fas fa-phone"></i>
+                        <span id="contact-phone-text">+91 9339355429</span>
+                    </a>
+                    <a href="mailto:dip49438@gmail.com" class="contact-detail" id="contact-email-link">
+                        <i class="fas fa-envelope"></i>
+                        <span id="contact-email-text">dip49438@gmail.com</span>
+                    </a>
+                </div>
+                <div class="contact-tools">
+                    <button type="button" class="contact-tool-btn" id="copy-email-btn"><i class="fas fa-copy"></i> Copy Email</button>
+                    <button type="button" class="contact-tool-btn" id="copy-phone-btn"><i class="fas fa-copy"></i> Copy Phone</button>
+                </div>
+            </div>
+            <form action="https://formbold.com/s/3VK2Z" id="contact-form" class="contact-form" method="POST"
+                novalidate>
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Your Name" required autocomplete="name">
+                    <input type="email" id="email" name="email" placeholder="Your Email" required
+                        autocomplete="email">
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="phone" name="phone" placeholder="Your Phone" autocomplete="tel">
+                    <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+                </div>
+                <div class="form-assist-row">
+                    <span class="draft-status" id="draft-status" aria-live="polite"></span>
+                    <span class="char-counter" id="message-counter" aria-live="polite">0/500</span>
+                </div>
+                <!-- spam protection -->
+                <input type="text" name="_gotcha" style="display:none">
+                <button type="submit" class="cta-btn">Send Message</button>
+            </form>
+        </div>
+        <div class="contact-success" id="success-msg" style="display:none;">Message sent successfully! I'll get back to
+            you soon.</div>
+    </section>
+
+    <!-- Footer Section Added -->
+    <section id="ai-assistant" class="ai-assistant" aria-label="Portfolio AI assistant">
+        <button type="button" class="ai-launcher" id="ai-launcher" aria-expanded="false" aria-controls="ai-panel">
+            <span class="ai-launcher-bubble">May I help you ?</span>
+            <span class="ai-launcher-avatar" aria-hidden="true">
+                <i class="fas fa-user-astronaut"></i>
+                <span class="ai-avatar-ring"></span>
+            </span>
+        </button>
+
+        <div class="ai-panel" id="ai-panel" hidden>
+            <div class="ai-panel-header">
+                <div>
+                    <p class="ai-panel-eyebrow">AI Assistant</p>
+                    <h3>Ask about my portfolio</h3>
+                    <p class="ai-panel-status" id="ai-status">Chat memory ready</p>
+                </div>
+                <div class="ai-header-actions">
+                    <button type="button" class="ai-header-btn" id="ai-copy-last" aria-label="Copy last AI reply"><i class="fas fa-copy"></i></button>
+                    <button type="button" class="ai-header-btn" id="ai-export" aria-label="Export AI chat"><i class="fas fa-download"></i></button>
+                    <button type="button" class="ai-header-btn" id="ai-clear" aria-label="Clear AI chat"><i class="fas fa-trash"></i></button>
+                    <button type="button" class="ai-close" id="ai-close" aria-label="Close AI assistant">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="ai-chat" id="ai-chat" aria-live="polite"></div>
+
+            <div class="ai-quick-actions" id="ai-quick-actions">
+                <button type="button" class="ai-chip" data-ai-prompt="Tell me about your skills">Skills</button>
+                <button type="button" class="ai-chip" data-ai-prompt="What projects are in your GitHub?">Projects</button>
+                <button type="button" class="ai-chip" data-ai-prompt="Tell me about your education">Education</button>
+                <button type="button" class="ai-chip" data-ai-prompt="Are you available for work?">Availability</button>
+                <button type="button" class="ai-chip" id="ai-admin-open">Control Panel</button>
+                <button type="button" class="ai-chip" data-ai-prompt="/help">Commands</button>
+            </div>
+
+            <form class="ai-input-row" id="ai-form">
+                <label class="sr-only" for="ai-input">Ask the portfolio assistant</label>
+                <input id="ai-input" class="ai-input" type="text" placeholder="Ask something like 'show my projects'" autocomplete="off">
+                <button type="submit" class="ai-send" aria-label="Send message to AI assistant"><i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer" id="site-footer"></footer>
+    <div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <div class="submit-overlay" id="submit-overlay" hidden>
+        <div class="submit-panel">
+            <div class="submit-spinner" aria-hidden="true"></div>
+            <h2 id="submit-title">Sending your message</h2>
+            <p id="submit-text">Please wait while the message is securely submitted.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+
+</body>
+
+</html>
